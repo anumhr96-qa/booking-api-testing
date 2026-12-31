@@ -2,7 +2,7 @@
 
 API tests in Postman for [Restful-Booker](https://restful-booker.herokuapp.com), a public practice API.
 
-Status: test run results and bug reports will be added after the first run.
+Status: last run on 31 December 2026: 18 checks passed, 6 failed, 0 errors. See [the bug reports](BUG-REPORTS.md) for the 5 bugs found.
 
 ## What is covered
 
